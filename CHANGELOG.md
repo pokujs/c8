@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.0.0](https://github.com/pokujs/c8/compare/v2.0.0...v3.0.0) (2026-12-28)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** upgrade c8 from ^11.0.0 to ^12.0.0
+* **deps:** upgrade `c8` from v11 to v12 ([#107](https://github.com/pokujs/c8/issues/107))
+
+### Miscellaneous Chores
+
+* **deps:** upgrade `c8` from v11 to v12 ([#107](https://github.com/pokujs/c8/issues/107)) ([40122e9](https://github.com/pokujs/c8/commit/40122e9c49783d42fc45ad4f62b9a4e385b54d93))
+* **deps:** upgrade c8 from ^11.0.0 to ^12.0.0 ([40122e9](https://github.com/pokujs/c8/commit/40122e9c49783d42fc45ad4f62b9a4e385b54d93))
+
 ## [2.0.0](https://github.com/pokujs/c8/compare/v1.2.0...v2.0.0) (2026-06-09)
 
 
