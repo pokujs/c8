@@ -22,7 +22,7 @@
     "lib"
   ],
   "engines": {
-    "node": "20 || >=22"
+    "node": "^20.19.0 || ^22.12.0 || >=23"
   },
   "scripts": {
     "pretest": "npm run build",
@@ -35,10 +35,10 @@
     "postupdate": "npm run lint:fix"
   },
   "dependencies": {
-    "c8": "^11.0.0",
+    "c8": "^12.0.0",
     "jsonc.min": "^1.1.2",
-    "toml.min": "^1.0.0",
-    "yaml.min": "^1.0.0"
+    "toml.min": "^2.0.1",
+    "yaml.min": "^2.0.0"
   },
   "peerDependencies": {
     "monocart-coverage-reports": "^2.12.9",
@@ -51,13 +51,13 @@
   },
   "devDependencies": {
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
-    "@types/node": "^25.9.13",
-    "monocart-coverage-reports": "^2.12.11",
+    "@types/node": "^26.6.12",
+    "monocart-coverage-reports": "^2.13.2",
     "packages-update": "^2.0.0",
-    "poku": "^4.3.2",
-    "prettier": "^3.8.3",
-    "tsx": "^4.22.3",
-    "typescript": "^6.0.3"
+    "poku": "^4.6.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   },
   "publishConfig": {
     "access": "public"

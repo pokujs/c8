@@ -19,14 +19,7 @@ type KnownReporter =
 type Reporter = KnownReporter | (string & NonNullable<unknown>);
 
 type KnownExtension =
-  | '.cjs'
-  | '.cts'
-  | '.js'
-  | '.jsx'
-  | '.mjs'
-  | '.mts'
-  | '.ts'
-  | '.tsx';
+  '.cjs' | '.cts' | '.js' | '.jsx' | '.mjs' | '.mts' | '.ts' | '.tsx';
 
 type Extension = KnownExtension | (string & NonNullable<unknown>);
 
