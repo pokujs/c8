@@ -1,0 +1,11 @@
+{
+  "packages": {
+    ".": {
+      "changelog-path": "CHANGELOG.md",
+      "exclude-paths": [".github", ".vscode", "test"],
+      "include-component-in-tag": false,
+      "package-name": "@pokujs/c8",
+      "release-type": "node"
+    }
+  }
+}
